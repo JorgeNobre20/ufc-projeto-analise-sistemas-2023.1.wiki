@@ -11,3 +11,9 @@
 - 2ª Iteração:
 - 3ª Iteração:
 
+### Equipe:
+
+- Antonio Jorge Nobre da Costa - 508997
+- André Luís Felício da Silva - 508042 
+- Silas Rodrigues de Sousa - 421763 
+- Ronald Ferreira Lima - 511576 
