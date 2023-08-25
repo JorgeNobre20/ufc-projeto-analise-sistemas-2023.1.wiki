@@ -1,13 +1,13 @@
-# Detalhes Sobre o Projeto
+(Nome do sistema) é um sistema para gerenciamento de competições esportivas de equipes de modalidades tradicionais cuja forma de competição é pontos corridos seguidos de mata-mata. 
 
-**Área de negócio:** Serviços. <br/>
-**Problema:** Gerência de campeonatos. <br/>
-**Público Alvo:** Organizadores de campeonatos. <br/>
+# Tabela de Conteúdos:
 
-### Membros da Equipe:
+- 1ª Iteração:
+  - Visão de negócio
+  - Casos de uso
+  - Glossário
+  - Lista de Riscos
 
-Antonio Jorge Nobre da Costa - 508997 <br/>
-André Luís Felício da Silva - 508042 <br/>
-Silas Rodrigues de Sousa - 421763 <br/>
-Ronald Ferreira Lima - 511576 <br/>
+- 2ª Iteração:
+- 3ª Iteração:
 
