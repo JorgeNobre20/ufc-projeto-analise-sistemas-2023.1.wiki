@@ -1,12 +1,16 @@
 # Riscos Técnicos:
 
-* ## Falhas no Sistema: Pode haver falhas técnicas no sistema, como bugs ou interrupções, que podem afetar a experiência dos usuários e a confiabilidade do sistema.
+* ## Falhas no Sistema: 
+Pode haver falhas técnicas no sistema, como bugs ou interrupções, que podem afetar a experiência dos usuários e a confiabilidade do sistema.
 
-* ## Problemas de Escalabilidade: Se o número de campeonatos, equipes e jogadores aumentar rapidamente, o sistema pode enfrentar problemas de escalabilidade, resultando em desempenho lento ou instabilidade.
+* ## Problemas de Escalabilidade: 
+Se o número de campeonatos, equipes e jogadores aumentar rapidamente, o sistema pode enfrentar problemas de escalabilidade, resultando em desempenho lento ou instabilidade.
 
-* ## Segurança de Dados: Riscos relacionados à segurança, como violações de dados ou ataques cibernéticos, podem comprometer informações confidenciais de equipes, jogadores e organizadores.
+* ## Segurança de Dados: 
+Riscos relacionados à segurança, como violações de dados ou ataques cibernéticos, podem comprometer informações confidenciais de equipes, jogadores e organizadores.
 
-* ## Dependência de Terceiros: Dependência de serviços externos, como provedores de hospedagem ou serviços de pagamento, pode resultar em interrupções se esses terceiros enfrentarem problemas técnicos.
+* ## Dependência de Terceiros:
+Dependência de serviços externos, como provedores de hospedagem ou serviços de pagamento, pode resultar em interrupções se esses terceiros enfrentarem problemas técnicos.
 
 # Riscos de Negócio:
 
