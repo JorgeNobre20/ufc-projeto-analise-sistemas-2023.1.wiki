@@ -17,3 +17,4 @@
 - André Luís Felício da Silva - 508042 
 - Silas Rodrigues de Sousa - 421763 
 - Ronald Ferreira Lima - 511576 
+- Deyvid Nascimento de Sousa - 535489
