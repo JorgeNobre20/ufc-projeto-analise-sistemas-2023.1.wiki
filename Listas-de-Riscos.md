@@ -1,6 +1,7 @@
 # Riscos Técnicos:
 
-* ### Falhas no Sistema: Pode haver falhas técnicas no sistema, como bugs ou interrupções, que podem afetar a experiência dos usuários e a confiabilidade do sistema.
+* ### Falhas no Sistema: 
+Pode haver falhas técnicas no sistema, como bugs ou interrupções, que podem afetar a experiência dos usuários e a confiabilidade do sistema.
 
 * ### Problemas de Escalabilidade: 
 Se o número de campeonatos, equipes e jogadores aumentar rapidamente, o sistema pode enfrentar problemas de escalabilidade, resultando em desempenho lento ou instabilidade.
