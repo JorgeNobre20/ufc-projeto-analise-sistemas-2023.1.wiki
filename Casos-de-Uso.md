@@ -1,5 +1,23 @@
 # Casos de uso Completos
-## **CDU01 - CADASTRAR EQUIPE NA COMPETIÇÃO**
+
+## **CDU01 - CRIA COMPETIÇÃO**
+
+**Ator:** Usuário administrador da competição
+
+**Garantia de sucesso:** Sistema garante que nova competição será criada
+
+**Fluxo Principal** 
+* Usuário administrador da competição informa a modalidade, numero de equipes e premiação
+* Usuario informa que se trata de competição mata-mata
+* Sistema exibe chaveamento e solicita que administrador cadastre as equipes
+* Sistema solicita que administrador data do sorteio
+
+**Fluxo altenativo**
+* Se usuário informar que se trata de competição de pontos corridos, sistema exibe tabela da competição
+* Se usuário não informar algumas das informações obrigatorias, exibir erro
+
+
+## **CDU02 - CADASTRAR EQUIPE NA COMPETIÇÃO**
 
 **Ator:** Usuário administrador da competição
 
