@@ -3,17 +3,17 @@
 # Tabela de Conteúdos:
 
 - 1ª Iteração:
-  - [Visão de Negócio do Projeto](https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Vis%C3%A3o-de-Neg%C3%B3cio-do-Projeto)
-  - [Casos de Uso](https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Casos-de-Uso)
-  - [Glossário](https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Gloss%C3%A1rio)
-  - [Lista de Riscos](https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Listas-de-Riscos)
+  - [Visão de Negócio do Projeto] (https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Vis%C3%A3o-de-Neg%C3%B3cio-do-Projeto)
+  - [Casos de Uso] (https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Casos-de-Uso)
+  - [Glossário] (https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Gloss%C3%A1rio)
+  - [Lista de Riscos] (https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Listas-de-Riscos)
 
 - 2ª Iteração:
 - 3ª Iteração:
 
 ### Equipe:
 
-- Antonio Jorge Nobre da Costa - 508997
+- Antônio Jorge Nobre da Costa - 508997
 - André Luís Felício da Silva - 508042 
 - Silas Rodrigues de Sousa - 421763 
 - Ronald Ferreira Lima - 511576 
