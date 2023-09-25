@@ -46,7 +46,7 @@
 * Sistema solicita que representate da equipe confirme a inclusão do novo membro para que seja submetido a posterior validação pela
 comissão do campeonato
 * Sistema permite que novos membros sejam cadastrados até o limite definido, respeitando os limities de cada aréa de atuação do membro da equipe
-* Sistema envia os dados cadastrados para validação e exibe status das solicitações de cadastramento (aceito, recusado)
+* Sistema envia os dados cadastrados para validação e exibe status das solicitações de cadastramento (em processamento, aceito, recusado)
 
 **Fluxo alternativo**
 * Se o número mínimo de membros da equipe não for atingido, o sistema exibe erro
