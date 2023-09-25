@@ -6,7 +6,7 @@
   - [Visão de Negócio do Projeto](https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Vis%C3%A3o-de-Neg%C3%B3cio-do-Projeto)
   - Casos de uso
   - Glossário
-  - Lista de Riscos
+  - [Lista de Riscos](https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Listas-de-Riscos)
 
 - 2ª Iteração:
 - 3ª Iteração:
