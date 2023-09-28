@@ -91,3 +91,9 @@ comissão do campeonato
 
 *  Competição em andamento teve um fim
 *  Sistema envia e-mail para os participantes da mesma, informando sua colocação e os vencedores
+
+## **CDU12 - Visualizar Estatísticas da Competição**
+
+*  O usuário pode selecionar uma competição específica na aba de status das competições.
+*  O sistema exibe estatísticas detalhadas da competição, como média de gols por partida, número de cartões amarelos e vermelhos, artilheiros, entre outros dados relevantes.
+* Isso permite aos usuários acompanhar o desempenho das equipes e jogadores ao longo da competição.
