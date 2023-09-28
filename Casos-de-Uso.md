@@ -73,21 +73,21 @@ comissão do campeonato
 # Casos de uso Resumidos 
 ## **CDU09 - Exibir status das competições**
 
-> Seleciona-se a aba de status de competições
-> Sistema exibe as competições em andamento e as recém finalizadas
-> Caso o usuário esteja logado, sistema exibe opção de filtro para competições em que o usuário esteja participando
-> Seleciona-se uma das competições 
-> Sistema exibe características do andamento da competição, resultados de rodadas, eliminados etc.
+*  Seleciona-se a aba de status de competições
+*  Sistema exibe as competições em andamento e as recém finalizadas
+*  Caso o usuário esteja logado, sistema exibe opção de filtro para competições em que o usuário esteja participando
+*  Seleciona-se uma das competições 
+*  Sistema exibe características do andamento da competição, resultados de rodadas, eliminados etc.
 
 ## **CDU10 - Mudanças na competição**
 
-> Usuário administrador da competição seleciona aba de edição de características da competição
-> Usuário efetua mudanças no andamento da competição, como, cancelamento, adiamento, outro chaveamento etc.
-> Usuário informa o motivo das mudanças
-> Sistema solicita confirmação para efetuar as mudanças
-> Sistema envia e-mail para todos os participantes do motivo e das mudanças efetuadas
+*  Usuário administrador da competição seleciona aba de edição de características da competição
+*  Usuário efetua mudanças no andamento da competição, como, cancelamento, adiamento, outro chaveamento etc.
+*  Usuário informa o motivo das mudanças
+*  Sistema solicita confirmação para efetuar as mudanças
+*  Sistema envia e-mail para todos os participantes do motivo e das mudanças efetuadas
 
 ## **CDU11 - Competição finalizada**
 
-> Competição em andamento teve um fim
-> Sistema envia e-mail para os participantes da mesma, informando sua colocação e os vencedores
+*  Competição em andamento teve um fim
+*  Sistema envia e-mail para os participantes da mesma, informando sua colocação e os vencedores
