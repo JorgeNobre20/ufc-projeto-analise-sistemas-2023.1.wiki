@@ -71,3 +71,23 @@ comissão do campeonato
 - O administrador da competição entra na área de competições, seleciona a competição desejada, seleciona o time que deseja remover da competição, informa o motivo e faz a solicitação de remoção. Após isso, o representante da equipe é notificado sobre o motivo da solicitação de remoção da participação e confirma a remoção tal que o time é removido totalmente da competição e todos os membros da equipe são notificados sobre o motivo da remoção.
 
 # Casos de uso Resumidos 
+## **CDU09 - Exibir status das competições**
+
+> Seleciona-se a aba de status de competições
+> Sistema exibe as competições em andamento e as recém finalizadas
+> Caso o usuário esteja logado, sistema exibe opção de filtro para competições em que o usuário esteja participando
+> Seleciona-se uma das competições 
+> Sistema exibe características do andamento da competição, resultados de rodadas, eliminados etc.
+
+## **CDU10 - Mudanças na competição**
+
+> Usuário administrador da competição seleciona aba de edição de características da competição
+> Usuário efetua mudanças no andamento da competição, como, cancelamento, adiamento, outro chaveamento etc.
+> Usuário informa o motivo das mudanças
+> Sistema solicita confirmação para efetuar as mudanças
+> Sistema envia e-mail para todos os participantes do motivo e das mudanças efetuadas
+
+## **CDU11 - Competição finalizada**
+
+> Competição em andamento teve um fim
+> Sistema envia e-mail para os participantes da mesma, informando sua colocação e os vencedores
