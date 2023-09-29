@@ -95,5 +95,5 @@ comissão do campeonato
 ## **CDU12 - Visualizar Estatísticas da Competição**
 
 *  O usuário pode selecionar uma competição específica na aba de status das competições.
-*  O sistema exibe estatísticas detalhadas da competição, como média de gols por partida, número de cartões amarelos e vermelhos, artilheiros, entre outros dados relevantes.
+*  O sistema exibe estatísticas detalhadas da competição, como média de pontos por partida, número de punições, maiores pontuadores individuais, entre outros dados relevantes.
 * Isso permite aos usuários acompanhar o desempenho das equipes e jogadores ao longo da competição.
