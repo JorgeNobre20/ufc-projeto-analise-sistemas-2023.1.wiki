@@ -51,6 +51,8 @@ comissão do campeonato
 **Fluxo alternativo**
 * Se o número mínimo de membros da equipe não for atingido, o sistema exibe erro
 
+## **CDU04 - **
+
 
 # Casos de uso Informais 
 ## **CDU05 - Cadastrar-se como jogador**
