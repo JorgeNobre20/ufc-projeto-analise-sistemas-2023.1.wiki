@@ -51,7 +51,7 @@ comissão do campeonato
 **Fluxo alternativo**
 * Se o número mínimo de membros da equipe não for atingido, o sistema exibe erro
 
-## **CDU04 - **
+## **CDU04 - GERAÇÃO E AGENDAMENTO DE PARTIDAS:**
 
 
 # Casos de uso Informais 
