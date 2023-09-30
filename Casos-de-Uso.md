@@ -51,8 +51,43 @@ comissão do campeonato
 **Fluxo alternativo**
 * Se o número mínimo de membros da equipe não for atingido, o sistema exibe erro
 
-## **CDU04 - GERAÇÃO E AGENDAMENTO DE PARTIDAS:**
+## **CDU04 - GERAÇÃO AUTOMÁTICA DE PARTIDAS:**
 
+**Ator:** Usuário administrador do campeonato
+
+**Garantia de sucesso:** O sistema gera partidas de acordo com as regras do campeonato
+
+**Fluxo principal** 
+* O administrador do campeonato seleciona a opção "Gerar Partidas" para o campeonato em questão
+* O sistema exibe uma lista de times ou participantes inscritos no campeonato
+* O administrador do campeonato define os critérios de geração de partidas
+* O sistema utiliza os critérios definidos para criar automaticamente as partidas
+* O sistema gera um cronograma de partidas com datas, horários e locais para cada jogo, levando em consideração as restrições de disponibilidade dos participantes e locais de jogo.
+* O administrador do campeonato revisa o cronograma de partidas gerado pelo sistema para garantir que esteja correto e atenda às necessidades do campeonato.
+
+**Fluxo alternativo**
+* Se houver algum conflito na geração de partidas devido à disponibilidade de times ou locais, o sistema notificará o administrador do Campeonato e permitirá que ele ajuste manualmente as datas, horários ou locais das partidas afetadas
+* Se o administrador do campeonato identificar algum erro no cronograma de partidas, ele terá a opção de editar manualmente as partidas ou os detalhes das partidas no sistema para corrigir qualquer problema
+
+## **CDU05 - GESTÃO DE PREMIAÇÃO:**
+
+**Ator:** Usuário administrador do campeonato 
+
+**Garantia de sucesso:** O sistema deve permitir que o administrador do campeonato defina e gerencie as premiações, garantindo que as premiações sejam corretamente configuradas e distribuídas aos vencedores do campeonato
+
+**Fluxo principal**
+* o administrador do campeonato seleciona a opção "Gestão de Premiação"
+* O sistema exibe uma lista de campeonatos registrados no sistema
+* O administrador seleciona o campeonato para o qual deseja gerenciar as premiações
+* O administrador seleciona a opção "Configurar Premiação" para o campeonato selecionado
+* O sistema permite que o administrador adicione, edite ou exclua categorias de premiação
+* O administrador define os critérios de elegibilidade para cada categoria de premiação, como a posição final da equipe no campeonato ou o desempenho individual dos jogadores
+* O administrador atribui prêmios específicos a cada categoria, como troféus, medalhas, dinheiro ou prêmios personalizados
+* O sistema registra as premiações configuradas e as torna visíveis para os participantes do campeonato
+
+**Fluxo alternativo**
+* Se o administrador selecionar a opção "Visualizar Premiações", o sistema exibirá uma lista das premiações configuradas para o campeonato, permitindo ao administrador revisar as informações existentes
+* Se o administrador não definir critérios de elegibilidade para uma categoria de premiação, o sistema exibirá uma mensagem de erro e impedirá que o administrador salve a configuração até que critérios apropriados sejam definidos
 
 # Casos de uso Informais 
 ## **CDU05 - Cadastrar-se como jogador**
