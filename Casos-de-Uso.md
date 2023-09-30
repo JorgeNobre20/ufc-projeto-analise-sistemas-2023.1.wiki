@@ -90,25 +90,25 @@ comissão do campeonato
 * Se o administrador não definir critérios de elegibilidade para uma categoria de premiação, o sistema exibirá uma mensagem de erro e impedirá que o administrador salve a configuração até que critérios apropriados sejam definidos
 
 # Casos de uso Informais 
-## **CDU05 - Cadastrar-se como jogador**
+## **CDU06 - Cadastrar-se como jogador**
 
 - O usuário que deseja se cadastrar como jogador entra na área de cadastro de jogador, informa nome, email, senha e foto de perfil. Após isso, um e-mail de confirmação de cadastro é enviado e o usuário só terá sua conta validada após fazer essa confirmação. Caso o email que o usuário digitou já esteja em uso por outro usuário, o sistema informa que o email já está em uso.
 
-## **CDU06 - Listar times do jogador**
+## **CDU07 - Listar times do jogador**
 
 - Após se autenticar no sistema, o jogador entra em uma área específica que lista todos os times em que é integrante. Caso o jogador não participe de nenhum time, o usuário deverá ser alertado sobre isso.
 
-## **CDU07 - Negar solicitação de participação no time**
+## **CDU08 - Negar solicitação de participação no time**
 
 - Após se autenticar no sistema.O jogador acessa a área de solicitações de participação e vê detalhes sobre o time no qual foi incluído. Nessa mesma área junto com as detalhes do time deve ser mostrado a opção "Rejeitar Solicitação", após selecionar essa opção e informar o motivo da rejeição, um email deve ser enviado ao representante da equipe informando a rejeição de ingresso no time e também o motivo.
 
 
-## **CDU08 - Remover partição do time em uma competição**
+## **CDU09 - Remover partição do time em uma competição**
 
 - O administrador da competição entra na área de competições, seleciona a competição desejada, seleciona o time que deseja remover da competição, informa o motivo e faz a solicitação de remoção. Após isso, o representante da equipe é notificado sobre o motivo da solicitação de remoção da participação e confirma a remoção tal que o time é removido totalmente da competição e todos os membros da equipe são notificados sobre o motivo da remoção.
 
 # Casos de uso Resumidos 
-## **CDU09 - Exibir status das competições**
+## **CDU10 - Exibir status das competições**
 
 *  Seleciona-se a aba de status de competições
 *  Sistema exibe as competições em andamento e as recém finalizadas
@@ -116,7 +116,7 @@ comissão do campeonato
 *  Seleciona-se uma das competições 
 *  Sistema exibe características do andamento da competição, resultados de rodadas, eliminados etc.
 
-## **CDU10 - Mudanças na competição**
+## **CDU11 - Mudanças na competição**
 
 *  Usuário administrador da competição seleciona aba de edição de características da competição
 *  Usuário efetua mudanças no andamento da competição, como, cancelamento, adiamento, outro chaveamento etc.
@@ -124,12 +124,12 @@ comissão do campeonato
 *  Sistema solicita confirmação para efetuar as mudanças
 *  Sistema envia e-mail para todos os participantes do motivo e das mudanças efetuadas
 
-## **CDU11 - Competição finalizada**
+## **CDU12 - Competição finalizada**
 
 *  Competição em andamento teve um fim
 *  Sistema envia e-mail para os participantes da mesma, informando sua colocação e os vencedores
 
-## **CDU12 - Visualizar Estatísticas da Competição**
+## **CDU13 - Visualizar Estatísticas da Competição**
 
 *  O usuário pode selecionar uma competição específica na aba de status das competições.
 *  O sistema exibe estatísticas detalhadas da competição, como média de pontos por partida, número de punições, maiores pontuadores individuais, entre outros dados relevantes.
