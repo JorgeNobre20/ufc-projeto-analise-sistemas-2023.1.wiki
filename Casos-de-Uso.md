@@ -8,13 +8,13 @@
 
 **Fluxo Principal** 
 * Usuário administrador da competição informa a modalidade, numero de equipes e premiação
-* Usuario informa que se trata de competição mata-mata
+* Usuário informa que se trata de competição mata-mata
 * Sistema exibe chaveamento e solicita que administrador cadastre as equipes
 * Sistema solicita que administrador data do sorteio
 
-**Fluxo altenativo**
+**Fluxo alternativo**
 * Se usuário informar que se trata de competição de pontos corridos, sistema exibe tabela da competição
-* Se usuário não informar algumas das informações obrigatorias, exibir erro
+* Se usuário não informar algumas das informações obrigatórias, exibir erro
 
 
 ## **CDU02 - CADASTRAR EQUIPE NA COMPETIÇÃO**
@@ -37,15 +37,15 @@
 
 **Ator:** Representante da equipe 
 
-**Garantia de sucesso:** representante da equipe devidamente auteticado
+**Garantia de sucesso:** representante da equipe devidamente autenticado
 
 **Fluxo principal**
 * Sistema exibe opção para inclusão dos membros da equipe, incluindo jogadores, comissão técnica e equipe médica
 * Sistema exibe se a equipe já possui alguma pessoa cadastrada
-* Representante prenche as informações solicitadas, incluindo, nome e função do membro da equipe
-* Sistema solicita que representate da equipe confirme a inclusão do novo membro para que seja submetido a posterior validação pela
+* Representante preenche as informações solicitadas, incluindo, nome e função do membro da equipe
+* Sistema solicita que o representante da equipe confirme a inclusão do novo membro para que seja submetido a posterior validação pela
 comissão do campeonato
-* Sistema permite que novos membros sejam cadastrados até o limite definido, respeitando os limities de cada aréa de atuação do membro da equipe
+* Sistema permite que novos membros sejam cadastrados até o limite definido, respeitando os limites de cada área de atuação do membro da equipe
 * Sistema envia os dados cadastrados para validação e exibe status das solicitações de cadastramento (em processamento, aceito, recusado)
 
 **Fluxo alternativo**
@@ -76,7 +76,7 @@ comissão do campeonato
 **Garantia de sucesso:** O sistema deve permitir que o administrador do campeonato defina e gerencie as premiações, garantindo que as premiações sejam corretamente configuradas e distribuídas aos vencedores do campeonato
 
 **Fluxo principal**
-* o administrador do campeonato seleciona a opção "Gestão de Premiação"
+* O administrador do campeonato seleciona a opção "Gestão de Premiação"
 * O sistema exibe uma lista de campeonatos registrados no sistema
 * O administrador seleciona o campeonato para o qual deseja gerenciar as premiações
 * O administrador seleciona a opção "Configurar Premiação" para o campeonato selecionado
@@ -100,7 +100,7 @@ comissão do campeonato
 
 ## **CDU08 - Negar solicitação de participação no time**
 
-- Após se autenticar no sistema.O jogador acessa a área de solicitações de participação e vê detalhes sobre o time no qual foi incluído. Nessa mesma área junto com as detalhes do time deve ser mostrado a opção "Rejeitar Solicitação", após selecionar essa opção e informar o motivo da rejeição, um email deve ser enviado ao representante da equipe informando a rejeição de ingresso no time e também o motivo.
+- Após se autenticar no sistema, o jogador acessa a área de solicitações de participação e vê detalhes sobre o time no qual foi incluído. Nessa mesma área junto com as detalhes do time deve ser mostrado a opção "Rejeitar Solicitação", após selecionar essa opção e informar o motivo da rejeição, um email deve ser enviado ao representante da equipe informando a rejeição de ingresso no time e também o motivo.
 
 
 ## **CDU09 - Remover partição do time em uma competição**
