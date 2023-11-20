@@ -8,6 +8,7 @@
   - [Glossário](https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Gloss%C3%A1rio)
   - [Lista de Riscos](https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Listas-de-Riscos)
   - [Modelo de Domínio e Diagramas de Sequências](https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Modelo-de-Dom%C3%ADnio-e-Diagramas-de-Sequ%C3%AAncia)
+  - [Diagramas de Comunicação](https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Diagramas-de-Comunica%C3%A7%C3%A3o)
 
 - 2ª Iteração:
 - 3ª Iteração:
