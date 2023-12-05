@@ -12,6 +12,8 @@
   - [Diagramas de Comunicação](https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Diagramas-de-Comunica%C3%A7%C3%A3o)
 
 - 2ª Iteração:
+  - [Diagrama de Classes](https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Diagrama-de-Classes)
+  - [Implementação do caso de criação e sorteio das partidas do campeonato] (https://)
 - 3ª Iteração:
 
 ### Equipe:
