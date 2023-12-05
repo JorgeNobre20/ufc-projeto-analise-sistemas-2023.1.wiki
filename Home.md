@@ -13,7 +13,8 @@
 
 - 2ª Iteração:
   - [Diagrama de Classes](https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/wiki/Diagrama-de-Classes)
-  - [Implementação do caso de criação e sorteio das partidas do campeonato] (https://)
+  - [Implementação do caso de criação de campeonato e sorteio das partidas](https://github.com/JorgeNobre20/ufc-projeto-analise-sistemas-2023.1/tree/main/lab07)
+
 - 3ª Iteração:
 
 ### Equipe:
